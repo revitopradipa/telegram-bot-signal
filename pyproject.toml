@@ -1,0 +1,12 @@
+[project]
+name = "telegram"
+version = "0.1.0"
+description = "Telegram bot for trading signals with Bybit integration"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "python-telegram-bot>=21.0",
+    "python-dotenv>=1.0.0",
+    "pybit>=5.8.0",
+    "apscheduler>=3.10.0",
+]
